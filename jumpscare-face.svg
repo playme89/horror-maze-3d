@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="mono"/>
+      <feBlend in="SourceGraphic" in2="mono" mode="soft-light"/>
+    </filter>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#31292b"/>
+      <stop offset="62%" stop-color="#100c0d"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="faceTone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#efe9e7"/>
+      <stop offset="55%" stop-color="#c2bcba"/>
+      <stop offset="100%" stop-color="#9e9795"/>
+    </linearGradient>
+    <radialGradient id="blood" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#5a0000"/>
+      <stop offset="100%" stop-color="#2a0000"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <g filter="url(#grain)">
+    <ellipse cx="450" cy="470" rx="285" ry="360" fill="url(#faceTone)"/>
+    <path d="M315 120C280 165 248 208 235 260" stroke="#3f3939" stroke-width="10" stroke-linecap="round" opacity=".52"/>
+    <path d="M356 88C332 160 318 240 316 330" stroke="#474140" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+    <path d="M530 102C528 188 535 290 544 402" stroke="#544d4c" stroke-width="8" stroke-linecap="round" opacity=".36"/>
+    <path d="M606 88C632 172 648 262 650 350" stroke="#4d4848" stroke-width="8" stroke-linecap="round" opacity=".4"/>
+    <path d="M678 138C712 200 730 252 734 320" stroke="#403b3b" stroke-width="10" stroke-linecap="round" opacity=".44"/>
+    <ellipse cx="314" cy="306" rx="120" ry="95" fill="#f4d9d8"/>
+    <ellipse cx="590" cy="308" rx="122" ry="95" fill="#f4d9d8"/>
+    <ellipse cx="314" cy="330" rx="136" ry="64" fill="url(#blood)" opacity=".92"/>
+    <ellipse cx="590" cy="332" rx="138" ry="64" fill="url(#blood)" opacity=".92"/>
+    <ellipse cx="304" cy="294" rx="88" ry="94" fill="#090909"/>
+    <ellipse cx="598" cy="296" rx="88" ry="96" fill="#090909"/>
+    <circle cx="312" cy="286" r="4" fill="#ececec"/>
+    <circle cx="606" cy="288" r="4" fill="#ececec"/>
+    <path d="M225 262C268 220 352 220 386 266" fill="none" stroke="#170d0e" stroke-width="12" stroke-linecap="round"/>
+    <path d="M500 264C544 220 634 220 680 268" fill="none" stroke="#170d0e" stroke-width="12" stroke-linecap="round"/>
+    <path d="M442 420C430 438 425 457 427 474" fill="none" stroke="#766e6d" stroke-width="12" stroke-linecap="round" opacity=".7"/>
+    <ellipse cx="450" cy="500" rx="46" ry="20" fill="#6e6766" opacity=".8"/>
+    <circle cx="426" cy="497" r="7" fill="#0c0c0c"/>
+    <circle cx="474" cy="500" r="7" fill="#0c0c0c"/>
+    <path d="M304 520C256 612 274 722 332 806" stroke="#2d2627" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+    <path d="M598 520C638 618 650 706 612 804" stroke="#2d2627" stroke-width="8" stroke-linecap="round" opacity=".28"/>
+    <path d="M290 612C346 570 556 570 622 618C640 676 636 728 598 760C530 785 366 782 304 744C270 706 260 662 290 612Z" fill="#100809"/>
+    <path d="M292 612C346 574 556 574 618 618" fill="none" stroke="#7d1010" stroke-width="12" stroke-linecap="round"/>
+    <path d="M320 742C380 782 534 784 588 742" fill="none" stroke="#681010" stroke-width="12" stroke-linecap="round"/>
+    <rect x="344" y="602" width="38" height="58" rx="8" fill="#f3cfd1"/>
+    <rect x="386" y="596" width="40" height="60" rx="8" fill="#f0ced0"/>
+    <rect x="430" y="592" width="42" height="64" rx="8" fill="#f5d3d5"/>
+    <rect x="478" y="596" width="38" height="60" rx="8" fill="#d68b72"/>
+    <rect x="526" y="604" width="26" height="54" rx="8" fill="#b77a5d"/>
+    <rect x="378" y="712" width="24" height="22" rx="6" fill="#87644c"/>
+    <rect x="414" y="716" width="22" height="20" rx="6" fill="#7f5d45"/>
+    <rect x="448" y="718" width="22" height="18" rx="6" fill="#7a573f"/>
+    <rect x="482" y="718" width="22" height="18" rx="6" fill="#76543d"/>
+    <rect x="516" y="714" width="22" height="20" rx="6" fill="#6f4f39"/>
+    <path d="M202 108C292 48 642 44 716 114" fill="none" stroke="#cec5c4" stroke-width="24" opacity=".14"/>
+  </g>
+</svg>

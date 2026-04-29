@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maze Stalker</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" width="1280" height="720"></canvas>
+
+      <div id="hud">
+        <div class="topbar">
+          <div class="panel">
+            <div class="label">OBJECTIVE</div>
+            <div id="objective">Find the exit before it finds you.</div>
+          </div>
+          <div class="panel small">
+            <div class="label">TENSION</div>
+            <div id="tensionValue">00%</div>
+          </div>
+          <div class="panel small">
+            <div class="label">STATUS</div>
+            <div id="statusValue">SEARCHING</div>
+          </div>
+        </div>
+
+        <div id="message">Click to enter the maze.</div>
+      </div>
+
+      <div id="intro" class="overlay visible">
+        <div class="card">
+          <h1>MAZE STALKER</h1>
+          <p>Escape the 3D maze while a hidden presence hunts you.</p>
+          <ul>
+            <li><span>Move:</span> WASD</li>
+            <li><span>Look:</span> Mouse</li>
+            <li><span>Sprint:</span> Shift</li>
+            <li><span>Restart:</span> R</li>
+          </ul>
+          <button id="startBtn">ENTER THE MAZE</button>
+        </div>
+      </div>
+
+      <div id="jumpscare" class="overlay">
+        <div class="flash"></div>
+        <div class="glitch-layer layer-a"></div>
+        <div class="glitch-layer layer-b"></div>
+        <img class="jumpscare-image" src="jumpscare-face.svg" alt="Jumpscare face">
+        <div class="jumpscare-text">DON'T LOOK BACK</div>
+      </div>
+
+      <div id="end" class="overlay">
+        <div class="card">
+          <h2 id="endTitle">YOU ESCAPED</h2>
+          <p id="endText">The exit opened before the thing could reach you.</p>
+          <button id="restartBtn">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
